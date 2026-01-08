@@ -1,0 +1,371 @@
+{
+  "TableName": "TR_LINE",
+  "Rules": [
+    {
+      "TargetColumn": "ID",
+      "SourceColumn": "ID",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7BA1\u7EBF\u7C7B\u578B",
+      "SourceColumn": "\u7BA1\u7EBF\u7C7B\u578B",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u8D77\u70B9\u70B9\u53F7",
+      "SourceColumn": "\u8D77\u70B9\u70B9\u53F7",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EC8\u70B9\u70B9\u53F7",
+      "SourceColumn": "\u7EC8\u70B9\u70B9\u53F7",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u8D77\u70B9\u57CB\u6DF1",
+      "SourceColumn": "\u8D77\u70B9\u57CB\u6DF1",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EC8\u70B9\u57CB\u6DF1",
+      "SourceColumn": "\u7EC8\u70B9\u57CB\u6DF1",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u8D77\u70B9\u7BA1\u70B9\u9AD8\u7A0B",
+      "SourceColumn": "\u8D77\u70B9\u7BA1\u70B9\u9AD8\u7A0B",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EC8\u70B9\u7BA1\u70B9\u9AD8\u7A0B",
+      "SourceColumn": "\u7EC8\u70B9\u7BA1\u70B9\u9AD8\u7A0B",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7BA1\u7EBF\u6750\u8D28",
+      "SourceColumn": "\u7BA1\u7EBF\u6750\u8D28",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u57CB\u8BBE\u65B9\u5F0F",
+      "SourceColumn": "\u57CB\u8BBE\u65B9\u5F0F",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7BA1\u5F84",
+      "SourceColumn": "\u7BA1\u5F84",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7535\u538B\u503C",
+      "SourceColumn": "\u7535\u538B\u503C",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u538B\u529B\u503C",
+      "SourceColumn": "\u538B\u529B\u503C",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EBF\u7F06\u6761\u6570",
+      "SourceColumn": "\u7EBF\u7F06\u6761\u6570",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u603B\u5B54\u6570",
+      "SourceColumn": "\u603B\u5B54\u6570",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u5DF2\u7528\u5B54\u6570",
+      "SourceColumn": "\u5DF2\u7528\u5B54\u6570",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u5B54\u5F84",
+      "SourceColumn": "\u5B54\u5F84",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u5957\u7BA1\u5C3A\u5BF8",
+      "SourceColumn": "\u5957\u7BA1\u5C3A\u5BF8",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u9053\u8DEF\u540D\u79F0",
+      "SourceColumn": "\u9053\u8DEF\u540D\u79F0",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u9053\u8DEF\u4EE3\u7801",
+      "SourceColumn": "\u9053\u8DEF\u4EE3\u7801",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u6D41\u5411",
+      "SourceColumn": "\u6D41\u5411",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u6743\u5C5E\u5355\u4F4D\u4EE3\u7801",
+      "SourceColumn": "\u6743\u5C5E\u5355\u4F4D\u4EE3\u7801",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u5EFA\u8BBE\u5E74\u4EE3",
+      "SourceColumn": "\u5EFA\u8BBE\u5E74\u4EE3",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EBF\u578B",
+      "SourceColumn": "\u7EBF\u578B",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u8F85\u52A9\u7C7B\u578B",
+      "SourceColumn": "\u8F85\u52A9\u7C7B\u578B",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u5220\u9664\u6807\u8BB0",
+      "SourceColumn": "\u5220\u9664\u6807\u8BB0",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u4E13\u4E1A\u6CE8\u8BB0\u5185\u5BB9",
+      "SourceColumn": "\u4E13\u4E1A\u6CE8\u8BB0\u5185\u5BB9",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u4E13\u4E1A\u6CE8\u8BB0X\u5750\u6807",
+      "SourceColumn": "\u4E13\u4E1A\u6CE8\u8BB0X\u5750\u6807",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u4E13\u4E1A\u6CE8\u8BB0Y\u5750\u6807",
+      "SourceColumn": "\u4E13\u4E1A\u6CE8\u8BB0Y\u5750\u6807",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u4E13\u4E1A\u6CE8\u8BB0\u89D2\u5EA6",
+      "SourceColumn": "\u4E13\u4E1A\u6CE8\u8BB0\u89D2\u5EA6",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EFC\u5408\u6CE8\u8BB0\u5185\u5BB9",
+      "SourceColumn": "\u7EFC\u5408\u6CE8\u8BB0\u5185\u5BB9",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EFC\u5408\u6CE8\u8BB0X\u5750\u6807",
+      "SourceColumn": "\u7EFC\u5408\u6CE8\u8BB0X\u5750\u6807",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EFC\u5408\u6CE8\u8BB0Y\u5750\u6807",
+      "SourceColumn": "\u7EFC\u5408\u6CE8\u8BB0Y\u5750\u6807",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EFC\u5408\u6CE8\u8BB0\u89D2\u5EA6",
+      "SourceColumn": "\u7EFC\u5408\u6CE8\u8BB0\u89D2\u5EA6",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u8981\u7D20\u7F16\u7801",
+      "SourceColumn": "\u8981\u7D20\u7F16\u7801",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7BA1\u6C9F\u6807\u5FD7\u7801",
+      "SourceColumn": "\u7BA1\u6C9F\u6807\u5FD7\u7801",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u4F7F\u7528\u72B6\u6001",
+      "SourceColumn": "\u4F7F\u7528\u72B6\u6001",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u63A2\u6D4B\u65F6\u95F4",
+      "SourceColumn": "\u63A2\u6D4B\u65F6\u95F4",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u63A2\u6D4B\u5355\u4F4D",
+      "SourceColumn": "\u63A2\u6D4B\u5355\u4F4D",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u76D1\u7406\u5355\u4F4D",
+      "SourceColumn": "\u76D1\u7406\u5355\u4F4D",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u5165\u5E93\u65F6\u95F4",
+      "SourceColumn": "\u5165\u5E93\u65F6\u95F4",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u6240\u5C5E\u884C\u653F\u533A",
+      "SourceColumn": "\u6240\u5C5E\u884C\u653F\u533A",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u6570\u636E\u6765\u6E90",
+      "SourceColumn": "\u6570\u636E\u6765\u6E90",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u5907\u6CE8",
+      "SourceColumn": "\u5907\u6CE8",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EBF\u72B6\u6001",
+      "SourceColumn": "\u7EBF\u72B6\u6001",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u8D77\u70B9X\u5750\u6807",
+      "SourceColumn": "\u8D77\u70B9X\u5750\u6807",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u8D77\u70B9Y\u5750\u6807",
+      "SourceColumn": "\u8D77\u70B9Y\u5750\u6807",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EC8\u70B9X\u5750\u6807",
+      "SourceColumn": "\u7EC8\u70B9X\u5750\u6807",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EC8\u70B9Y\u5750\u6807",
+      "SourceColumn": "\u7EC8\u70B9Y\u5750\u6807",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u6240\u5728\u5C0F\u533A",
+      "SourceColumn": "\u6240\u5728\u5C0F\u533A",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u9632\u8150\u65B9\u5F0F",
+      "SourceColumn": "\u9632\u8150\u65B9\u5F0F",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u79FB\u4EA4\u65E5\u671F",
+      "SourceColumn": "\u79FB\u4EA4\u65E5\u671F",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u63A2\u6D4B\u65B9\u6CD5",
+      "SourceColumn": "\u63A2\u6D4B\u65B9\u6CD5",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u63A2\u6D4B\u6761\u4EF6",
+      "SourceColumn": "\u63A2\u6D4B\u6761\u4EF6",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u4F7F\u7528\u5355\u4F4D",
+      "SourceColumn": "\u4F7F\u7528\u5355\u4F4D",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u8D77\u70B9\u56FE\u5E45\u7F16\u53F7",
+      "SourceColumn": "\u8D77\u70B9\u56FE\u5E45\u7F16\u53F7",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u957F\u5EA6",
+      "SourceColumn": "\u957F\u5EA6",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u8D77\u70B9\u7269\u63A2\u70B9\u53F7",
+      "SourceColumn": "\u8D77\u70B9\u7269\u63A2\u70B9\u53F7",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7EC8\u70B9\u7269\u63A2\u70B9\u53F7",
+      "SourceColumn": "\u7EC8\u70B9\u7269\u63A2\u70B9\u53F7",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u7AE3\u5DE5\u5E74\u4EFD",
+      "SourceColumn": "\u7AE3\u5DE5\u5E74\u4EFD",
+      "ConstantValue": null,
+      "Comment": ""
+    },
+    {
+      "TargetColumn": "\u53D8\u5316\u60C5\u51B5",
+      "SourceColumn": "\u53D8\u5316\u60C5\u51B5",
+      "ConstantValue": null,
+      "Comment": ""
+    }
+  ]
+}
